@@ -4,7 +4,11 @@
 
 ## How it was tested
 
-<!-- Commands, test names, or CI runs. For hardware, name the device and image version. -->
+<!--
+We expect you to test your PR and to know what it does.
+List the commands, test names, or CI runs. For hardware, name the device and
+image version.
+-->
 
 ## What I'm unsure about
 
