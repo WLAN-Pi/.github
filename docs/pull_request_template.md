@@ -2,7 +2,7 @@
 
 <!-- What behaves differently and why. Link the issue: "closes #42". -->
 
-## Verification
+## How it was verified
 
 <!--
 We expect you to test your PR and to know what it does.
