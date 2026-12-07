@@ -2,13 +2,20 @@
 
 <!-- What behaves differently and why. Link the issue: "closes #42". -->
 
-## How it was tested
+## Verification
 
 <!--
 We expect you to test your PR and to know what it does.
-List the commands, test names, or CI runs. For hardware, name the device and
-image version.
+List the commands, test names, or CI runs. For hardware, name the device,
+driver and image version. Say what each one showed: test counts, exit codes,
+the state you saw. Say what you did not run and why.
 -->
+
+Commands run:
+
+What they showed:
+
+Not run:
 
 ## What I'm unsure about
 
